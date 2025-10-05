@@ -10,11 +10,14 @@ Our experienced legal team helps Queensland clients secure **lump-sum TPD compen
 - **Comprehensive Support:** From TPD and income protection to death benefit claims.  
 
 ## ⚖️ Our Key Services
-- TPD Superannuation Claims  
-- TPD Insurance Claims  
-- Income Protection Claims  
-- Disability & Impairment Claims  
-- Life Insurance Death Benefits  
+- Superannuation TPD Claims
+- Life Insurance & Death Benefit Claims
+- Income Protection Claims
+- Permanent Impairment Claims
+- Trauma / Critical Illness Claims
+- Total & Temporary Disability (TTD) Claims
+- Rejected / Disputed Claims & AFCA Complaints
+- Multiple Super Fund Claims 
 
 ## 📍 Our Details
 **Business Name:** TPD Claims Lawyers  
